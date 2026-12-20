@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Smart Project Tracking for Modern Teams</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Task<span>Flow</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Start Free</a>
+      </nav>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Built for Remote &amp; Fast-Moving Teams</span>
+        <h1>Organize Projects and Ship Work Twice as Fast.</h1>
+        <p>Replace scattered spreadsheets and endless chat threads with one clean workspace for tasks, deadlines, and client updates.</p>
+        <div class="hero-buttons">
+          <a href="#pricing" class="btn btn-primary">Get Started Free</a>
+          <a href="#features" class="btn btn-outline">See How It Works</a>
+        </div>
+        <p class="hero-note">No credit card required &bull; Free 14-day Pro trial</p>
+      </div>
+
+      <!-- CSS UI PREVIEW CARD -->
+      <div class="hero-card">
+        <div class="card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="card-title">Website Redesign Sprint</span>
+        </div>
+        <div class="task-item done">
+          <span>&#10003; Wireframe &amp; Figma Layout</span>
+          <span class="tag green">Done</span>
+        </div>
+        <div class="task-item active">
+          <span>&#9679; Responsive HTML &amp; CSS Build</span>
+          <span class="tag blue">In Progress</span>
+        </div>
+        <div class="task-item">
+          <span>&#9675; Mobile QA &amp; Netlify Launch</span>
+          <span class="tag gray">Next</span>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Sprint Progress</span>
+            <span>68%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>Everything Your Team Needs in One Place</h2>
+        <p>Simple tools designed to keep projects clear from kickoff to final delivery.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon-box">&#9889;</div>
+          <h3>Visual Task Boards</h3>
+          <p>Drag tasks across To-Do, In Progress, and Completed stages so everyone knows what happens next.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-box">&#128274;</div>
+          <h3>Client Share Links</h3>
+          <p>Share live read-only progress links with clients without forcing them to create an account.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-box">&#128200;</div>
+          <h3>Built-In Time Tracking</h3>
+          <p>Track billable hours per task with one click and export clean weekly reports automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION WITH JS TOGGLE -->
+  <section class="section bg-light" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <h2>Simple, Transparent Pricing</h2>
+        <p>Switch between monthly and yearly billing to save 20%.</p>
+        <div class="billing-toggle">
+          <span id="monthlyLabel" class="active-plan">Monthly</span>
+          <label class="switch">
+            <input type="checkbox" id="billingSwitch" />
+            <span class="slider"></span>
+          </label>
+          <span id="yearlyLabel">Yearly <small>(Save 20%)</small></span>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price"><span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="period">/mo</span></p>
+          <p class="plan-desc">For solo freelancers organizing personal projects.</p>
+          <ul>
+            <li>&#10003; Up to 3 active projects</li>
+            <li>&#10003; Unlimited tasks &amp; checklists</li>
+            <li>&#10003; Mobile &amp; desktop access</li>
+          </ul>
+          <a href="#" class="btn btn-outline full-width">Start Free</a>
+        </div>
+
+        <div class="price-card popular">
+          <span class="popular-badge">Most Popular</span>
+          <h3>Pro Team</h3>
+          <p class="price"><span class="currency">$</span><span class="amount" data-monthly="15" data-yearly="12">15</span><span class="period">/mo</span></p>
+          <p class="plan-desc">For growing teams and client-facing agencies.</p>
+          <ul>
+            <li>&#10003; Unlimited projects &amp; members</li>
+            <li>&#10003; Client live preview links</li>
+            <li>&#10003; Built-in time &amp; invoice tracking</li>
+          </ul>
+          <a href="#" class="btn btn-primary full-width">Start 14-Day Trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION SECTION -->
+  <section class="section" id="faq">
+    <div class="container faq-container">
+      <div class="section-head">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Can I use TaskFlow for free? <span>+</span></button>
+        <div class="faq-answer">
+          <p>Yes! Our Starter plan is 100% free forever for up to 3 active projects with no credit card required.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Does it work smoothly on mobile phones? <span>+</span></button>
+        <div class="faq-answer">
+          <p>Absolutely. TaskFlow is built mobile-first so you can check tasks, update deadlines, and message teammates from any phone or tablet.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Can I cancel or switch plans anytime? <span>+</span></button>
+        <div class="faq-answer">
+          <p>Yes, you can upgrade, downgrade, or cancel your subscription in one click from your account settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 TaskFlow Inc. Built by Dino Afandi.</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
